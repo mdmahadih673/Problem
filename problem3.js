@@ -4,10 +4,13 @@ const vowels = 'aeiou'
 
 const resuls = []
 
-for(const char of srt){
-    if(vowels.includes(char)){
-        resuls.push(char)
-    }
-}
+// for(const char of srt){
+//     if(vowels.includes(char)){
+//         resuls.push(char)
+//     }
+// }
 
-console.log(resuls);
+const vowel = srt.toLocaleLowerCase().split("").filter(char =>{
+    return vowels.includes(char)
+})
+console.log(vowel);
