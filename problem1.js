@@ -6,3 +6,4 @@ const evenNumbers = number.filter(num => num % 2 === 0)
 const notEvenNumbers = number.filter(num => num % 2 !== 0)
 
 console.log((notEvenNumbers),(evenNumbers));
+
